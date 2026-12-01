@@ -3,106 +3,207 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="Terrazzo Pizza e Burguer: pizzas artesanais e hambúrgueres na parrilha em Camaçari. Consulte sabores, valores e faça seu pedido.">
-  <title>Terrazzo Pizza e Burguer | Camaçari</title>
+  <meta name="theme-color" content="#0d1018">
+  <meta name="description" content="Conheça pizzas artesanais e burguers na parrilha do Terrazzo em Camaçari. Monte sua lista e consulte sabores e preços por telefone.">
+  <title>Terrazzo Pizza e Burguer | Cardápio</title>
   <link rel="icon" href="assets/logo-terrazzo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="palette.css">
-  <link rel="stylesheet" href="menu.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="glass.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.4 5.4 0 0 0-7.6 0L12 6.1l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.5a5.4 5.4 0 0 0 0-7.6Z"></path></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7l.4 2.5a2 2 0 0 1-.6 1.8L8.5 10.4a16 16 0 0 0 5.1 5.1l1.4-1.3a2 2 0 0 1 1.8-.6l2.5.4a2 2 0 0 1 1.7 1.9Z"></path></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"></path></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"></path></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></symbol>
+  </svg>
+
   <a class="skip-link" href="#cardapio">Pular para o cardápio</a>
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="wrapper header__inner">
       <a class="brand" href="#inicio" aria-label="Terrazzo Pizza e Burguer, início">
-        <img class="brand-logo" src="assets/logo-terrazzo.png" width="150" height="150" alt="">
-        <span class="brand-name">TERRAZZO<small>PIZZA E BURGUER</small></span>
+        <img src="assets/logo-terrazzo.png" width="150" height="150" alt="">
+        <span>Terrazzo<small>PIZZA E BURGUER</small></span>
       </a>
-      <nav class="desktop-nav" aria-label="Navegação principal">
-        <a href="#cardapio">Cardápio</a>
+      <div class="header__location">
+        <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+        <span>Entrega e atendimento<strong>Camaçari, BA</strong></span>
+      </div>
+      <nav class="header__nav" aria-label="Navegação principal">
+        <a href="#cardapio" data-show-catalog>Cardápio</a>
         <a href="#sobre">A casa</a>
-        <a href="#contato">Onde estamos</a>
+        <a href="#contato">Contato</a>
       </nav>
-      <a class="header-button" href="tel:+5571981039452">Ligue para pedir <span aria-hidden="true">↗</span></a>
-      <a class="mobile-menu-link" href="#cardapio">Cardápio <span aria-hidden="true">↓</span></a>
+      <button class="header__favorite" type="button" data-favorites-toggle aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#icon-heart"></use></svg> Favoritos
+      </button>
+      <button class="header__bag" type="button" data-open-cart aria-label="Abrir sacola, 0 itens">
+        <svg class="icon" aria-hidden="true"><use href="#icon-bag"></use></svg><span class="header__bag-label">Sacola</span><span class="count-badge" data-cart-count hidden>0</span>
+      </button>
     </div>
   </header>
 
   <main id="inicio">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow light"><span class="eyebrow-dot"></span> TERRAZZO <span class="eyebrow-divider">/</span> CAMAÇARI, BAHIA</p>
-          <h1 id="hero-title">O que você<br><em>vai pedir?</em></h1>
-          <p class="hero-description">Escolha entre pizzas artesanais e burguers na parrilha. Consulte os sabores e preços por telefone.</p>
-          <nav class="hero-actions" aria-label="Ir para uma categoria do cardápio">
-            <a class="button button-orange hero-category" href="#pizzas">Ver pizzas <span aria-hidden="true">↓</span></a>
-            <a class="button button-outline hero-category" href="#burguers">Ver burguers <span aria-hidden="true">↓</span></a>
-          </nav>
-          <div class="hero-bottom"><span>DELIVERY E ATENDIMENTO NO LOCAL</span></div>
+    <div class="wrapper">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__media">
+          <img src="assets/burger.webp" alt="Imagem ilustrativa de um hambúrguer artesanal" fetchpriority="high">
+          <span class="photo-credit hero__credit">Imagem ilustrativa</span>
         </div>
-        <div class="hero-image-wrap">
-          <img class="hero-image" src="assets/burger.jpg" alt="Imagem ilustrativa de um hambúrguer artesanal" fetchpriority="high">
-          <div class="image-shade" aria-hidden="true"></div>
-          <div class="hero-photo-caption"><span>BOA COMIDA.<br>BOA COMPANHIA.</span><small>Imagem ilustrativa</small></div>
-          <div class="hero-stamp" aria-hidden="true"><span>FEITO COM</span><strong>PAIXÃO</strong><span>EM CAMAÇARI</span></div>
+        <div class="hero__content">
+          <p class="eyebrow">TERRAZZO EM CAMAÇARI</p>
+          <h1 id="hero-title">Seu próximo<br><span>sabor favorito.</span></h1>
+          <p>Pizza artesanal e burguer na parrilha. Escolha o que deseja e consulte sabores e preços com a gente.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#cardapio" data-show-catalog>Explorar cardápio</a>
+            <a class="hero__phone" href="tel:+5571981039452"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg> Ligar para pedir</a>
+          </div>
+          <div class="hero__tags"><span>NA PARRILHA</span><span>DELIVERY E NO LOCAL</span></div>
         </div>
-      </div>
-      <div class="hero-side-label" aria-hidden="true">TERRAZZO · PIZZA E BURGUER</div>
-    </section>
+        <div class="hero__floating glass"><span>ESPECIALIDADES DA CASA</span><strong>Pizza &amp; burguer</strong><small>Sabores sob consulta</small></div>
+      </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="container ticker-inner"><span>PIZZA ARTESANAL</span><b>✳</b><span>BURGUER NA PARRILHA</span><b>✳</b><span>FEITO PARA COMPARTILHAR</span><b>✳</b><span>CAMAÇARI — BA</span></div>
-    </div>
-
-    <section class="menu-section" id="cardapio" aria-labelledby="menu-title">
-      <div class="container">
+      <section class="catalog" id="cardapio" aria-labelledby="catalog-title">
         <div class="section-heading">
-          <div><p class="eyebrow dark"><span class="eyebrow-dot"></span> CARDÁPIO TERRAZZO</p><h2 id="menu-title">Escolha uma<br><em>categoria.</em></h2></div>
-          <p>Selecione uma categoria para conhecer nossas especialidades.</p>
+          <div><p class="eyebrow">ENCONTRE SEU FAVORITO</p><h2 id="catalog-title">O que você vai pedir?</h2><p>Escolha uma categoria e monte uma lista para consultar.</p></div>
+          <form class="search glass" id="search-form" role="search">
+            <label class="sr-only" for="search-input">Buscar categorias do cardápio</label>
+            <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input id="search-input" type="search" placeholder="Busque pizzas ou burguers" autocomplete="off">
+            <button class="search__clear" id="clear-search" type="button" aria-label="Limpar busca" hidden><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+          </form>
         </div>
-        <nav class="category-nav" aria-label="Categorias do cardápio">
-          <a href="#pizzas"><span>Pizzas</span><span aria-hidden="true">↓</span></a>
-          <a href="#burguers"><span>Burguers</span><span aria-hidden="true">↓</span></a>
-        </nav>
-        <div class="menu-note"><div><span class="note-icon" aria-hidden="true">i</span><p><strong>Sabores e preços por telefone</strong><br>Ligue para conhecer as opções e fazer seu pedido.</p></div><a href="tel:+5571981039452">(71) 98103-9452 <span aria-hidden="true">↗</span></a></div>
-        <div class="menu-grid">
-          <article class="menu-card" id="pizzas" tabindex="-1" aria-labelledby="pizza-title">
-            <div class="card-image"><img src="assets/pizza.jpg" alt="Imagem ilustrativa de pizza artesanal" loading="lazy"><span class="card-number">01 / PIZZAS</span><span class="image-credit">Imagem ilustrativa</span></div>
-            <div class="card-content"><div class="card-title-row"><h3 id="pizza-title">Pizzas<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Consulte os sabores e preços disponíveis para escolher sua pizza.</p><a class="card-link" href="tel:+5571981039452" aria-label="Ligar para consultar sabores e preços de pizzas">LIGAR PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="menu-card" id="burguers" tabindex="-1" aria-labelledby="burger-title">
-            <div class="card-image"><img src="assets/burger.jpg" alt="Imagem ilustrativa de hambúrguer" loading="lazy"><span class="card-number">02 / NA PARRILHA</span><span class="image-credit">Imagem ilustrativa</span></div>
-            <div class="card-content"><div class="card-title-row"><h3 id="burger-title">Burguers<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Consulte os sabores e preços dos nossos burguers na parrilha.</p><a class="card-link" href="tel:+5571981039452" aria-label="Ligar para consultar sabores e preços de burguers">LIGAR PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="about-section" id="sobre" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="about-emblem" aria-hidden="true"><div class="emblem-ring"><span>PIZZA · BURGUER · CAMAÇARI</span><img class="about-logo" src="assets/logo-terrazzo.png" width="150" height="150" alt=""><small>BOA COMIDA<br>É PARA COMPARTILHAR</small></div></div>
-        <div class="about-copy"><p class="eyebrow light"><span class="eyebrow-dot"></span> A CASA É SUA</p><h2 id="about-title">Sabor para<br><em>estar junto.</em></h2><p>Um lugar para aproveitar boas conversas, reunir a família e dividir uma mesa. E, quando preferir, o Terrazzo também vai até você.</p><div class="about-tags"><span>ATENDIMENTO NO LOCAL</span><span>DELIVERY</span></div><a class="text-link light-link" href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer">Acompanhe no Instagram <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="visit-section" id="contato" aria-labelledby="visit-title">
-      <div class="container visit-grid">
-        <div class="visit-intro"><p class="eyebrow dark"><span class="eyebrow-dot"></span> ESPERAMOS POR VOCÊ</p><h2 id="visit-title">Bateu a fome?<br><em>Chega mais.</em></h2><p>No Terrazzo, sempre tem espaço para bons momentos à mesa.</p><a class="button button-dark" href="tel:+5571981039452">Ligue para a gente <span aria-hidden="true">↗</span></a></div>
-        <div class="visit-details">
-          <div class="detail-row"><span class="detail-number">01</span><div><h3>ONDE ESTAMOS</h3><p>Av. Concêntrica, Alto da Cruz<br>Camaçari — BA</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Terrazzo%20Pizza%20e%20Burguer%2C%20Av.%20Conc%C3%AAntrica%2C%20Cama%C3%A7ari%20BA" target="_blank" rel="noopener noreferrer">COMO CHEGAR ↗</a></div></div>
-          <div class="detail-row"><span class="detail-number">02</span><div><h3>HORÁRIO</h3><p>Terça a domingo<br>18h às 23h30</p><small>Horário informado no Instagram. Confirme antes de visitar.</small></div></div>
-          <div class="detail-row"><span class="detail-number">03</span><div><h3>FALE COM A GENTE</h3><p><a class="phone-link" href="tel:+5571981039452">(71) 98103-9452</a></p><a href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer">@TERRAZZOCAMACARI ↗</a></div></div>
+        <div class="category-heading"><h3>Categorias</h3><span>Deslize para ver mais →</span></div>
+        <div class="category-list" role="group" aria-label="Filtrar categorias">
+          <button class="category-chip" type="button" data-filter="all" aria-pressed="true"><span class="category-chip__icon"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg></span><span>Todos</span></button>
+          <button class="category-chip" type="button" data-filter="pizza" aria-pressed="false"><img src="assets/pizza.webp" width="64" height="64" alt="" loading="lazy"><span>Pizzas</span></button>
+          <button class="category-chip" type="button" data-filter="burger" aria-pressed="false"><img src="assets/burger.webp" width="64" height="64" alt="" loading="lazy"><span>Burguers</span></button>
         </div>
-      </div>
-    </section>
+
+        <div class="catalog__heading">
+          <div><h3 id="results-title">Nossas especialidades</h3><p id="results-status" role="status" aria-live="polite" aria-atomic="true">2 categorias disponíveis para consulta</p></div>
+          <button class="text-action" id="show-all" type="button" hidden>Ver todas</button>
+        </div>
+
+        <div class="catalog__layout">
+          <div>
+            <div class="product-grid" id="product-grid">
+              <article class="product-card glass" data-product="pizza">
+                <div class="product-card__image">
+                  <img src="assets/pizza.webp" alt="Imagem ilustrativa de pizza artesanal" loading="lazy">
+                  <span class="photo-credit">Imagem ilustrativa</span>
+                  <button class="favorite icon-button" type="button" data-favorite="pizza" aria-pressed="false" aria-label="Adicionar pizzas aos favoritos"><svg class="icon" aria-hidden="true"><use href="#icon-heart"></use></svg></button>
+                </div>
+                <div class="product-card__body">
+                  <p class="product-card__eyebrow">PARA COMPARTILHAR</p>
+                  <h4>Pizzas artesanais</h4>
+                  <p class="product-card__description">Sabores preparados para reunir a turma.</p>
+                  <p class="product-card__price">Valores sob consulta</p>
+                  <button class="btn btn--primary product-card__action" type="button" data-product-open="pizza"><span class="action-long">Montar consulta</span><span class="action-short">Consultar</span></button>
+                </div>
+              </article>
+              <article class="product-card glass" data-product="burger">
+                <div class="product-card__image">
+                  <img src="assets/burger.webp" alt="Imagem ilustrativa de hambúrguer artesanal" loading="lazy">
+                  <span class="photo-credit">Imagem ilustrativa</span>
+                  <button class="favorite icon-button" type="button" data-favorite="burger" aria-pressed="false" aria-label="Adicionar burguers aos favoritos"><svg class="icon" aria-hidden="true"><use href="#icon-heart"></use></svg></button>
+                </div>
+                <div class="product-card__body">
+                  <p class="product-card__eyebrow">NA PARRILHA</p>
+                  <h4>Burguers artesanais</h4>
+                  <p class="product-card__description">Burguer suculento, feito na parrilha.</p>
+                  <p class="product-card__price">Valores sob consulta</p>
+                  <button class="btn btn--primary product-card__action" type="button" data-product-open="burger"><span class="action-long">Montar consulta</span><span class="action-short">Consultar</span></button>
+                </div>
+              </article>
+            </div>
+            <div class="empty-state glass" id="empty-results" hidden><strong>Nenhuma categoria encontrada</strong><p>Experimente outra busca ou veja todas as especialidades.</p><button class="btn btn--secondary" type="button" data-reset-catalog>Ver todas</button></div>
+          </div>
+          <aside class="help-card glass" aria-labelledby="help-title">
+            <span class="help-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-bag"></use></svg></span>
+            <p class="eyebrow">COMO FUNCIONA</p>
+            <h3 id="help-title">Seu pedido, sem complicação.</h3>
+            <ol><li><span>1</span> Escolha uma categoria.</li><li><span>2</span> Monte sua lista na sacola.</li><li><span>3</span> Ligue para confirmar sabores e valores.</li></ol>
+            <a class="btn btn--secondary" href="tel:+5571981039452"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg> (71) 98103-9452</a>
+          </aside>
+        </div>
+        <p class="catalog__notice"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg> Sabores, disponibilidade e preços são confirmados por telefone.</p>
+      </section>
+
+      <section class="social-banner glass" id="sobre" aria-labelledby="social-title">
+        <div><p class="eyebrow">VEM CONHECER</p><h2 id="social-title">Bons sabores.<br><span>Boa companhia.</span></h2><p>Veja fotos e novidades do Terrazzo no Instagram.</p><a class="btn btn--secondary" href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg> Acompanhar no Instagram</a></div>
+        <div class="social-banner__image"><img src="assets/pizza.webp" alt="Imagem ilustrativa de pizza" loading="lazy"><span class="photo-credit">Imagem ilustrativa</span></div>
+      </section>
+
+      <section class="visit" id="contato" aria-labelledby="visit-title">
+        <div class="visit__intro"><p class="eyebrow">ESPERAMOS POR VOCÊ</p><h2 id="visit-title">Chega mais.</h2><p>Para comer aqui ou pedir em casa, fale com a nossa equipe.</p></div>
+        <div class="visit__grid">
+          <div class="visit-card glass"><span class="visit-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg></span><div><h3>Onde estamos</h3><p>Av. Concêntrica, Alto da Cruz<br>Camaçari — BA</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Terrazzo%20Pizza%20e%20Burguer%2C%20Av.%20Conc%C3%AAntrica%2C%20Cama%C3%A7ari%20BA" target="_blank" rel="noopener noreferrer">Como chegar</a></div></div>
+          <div class="visit-card glass"><span class="visit-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg></span><div><h3>Horário</h3><p>Terça a domingo<br>18h às 23h30</p><small>Horário informado no Instagram. Confirme antes de visitar.</small></div></div>
+          <div class="visit-card glass"><span class="visit-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span><div><h3>Fale com a gente</h3><p><a class="visit-card__phone" href="tel:+5571981039452">(71) 98103-9452</a></p><a href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer">@terrazzocamacari</a></div></div>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio"><img class="brand-logo" src="assets/logo-terrazzo.png" width="150" height="150" alt=""><span class="brand-name">TERRAZZO<small>PIZZA E BURGUER</small></span></a><p>Feito para bons momentos. Camaçari, Bahia.</p><a href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a></div></footer>
-  <div class="mobile-cta"><span>FAÇA SEU PEDIDO<strong>(71) 98103-9452</strong></span><a href="tel:+5571981039452">Ligar para pedir <span aria-hidden="true">↗</span></a></div>
+  <footer class="site-footer"><div class="wrapper footer__inner"><span>Terrazzo Pizza e Burguer · Camaçari, BA</span><a href="#inicio">Voltar ao início</a></div></footer>
+
+  <nav class="bottom-nav glass" aria-label="Navegação rápida">
+    <a class="bottom-nav__item" href="#inicio" data-nav-item="home" aria-current="location"><svg class="icon" aria-hidden="true"><use href="#icon-home"></use></svg><span>Início</span></a>
+    <a class="bottom-nav__item" href="#cardapio" data-nav-item="catalog" data-show-catalog><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg><span>Cardápio</span></a>
+    <button class="bottom-nav__item" type="button" data-nav-item="favorites" data-favorites-toggle aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-heart"></use></svg><span>Favoritos</span></button>
+    <button class="bottom-nav__item bottom-nav__bag" type="button" data-nav-item="cart" data-open-cart aria-label="Abrir sacola, 0 itens"><svg class="icon" aria-hidden="true"><use href="#icon-bag"></use></svg><span>Sacola</span><span class="count-badge" data-cart-count hidden>0</span></button>
+  </nav>
+
+  <dialog class="sheet" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="sheet__inner">
+      <button class="sheet__close icon-button" type="button" data-close-detail aria-label="Fechar detalhes"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      <div class="detail__image"><img id="detail-image" src="assets/pizza.webp" alt=""><span class="photo-credit">Imagem ilustrativa</span></div>
+      <div class="sheet__body">
+        <p class="eyebrow">MONTE SUA CONSULTA</p>
+        <h2 id="detail-title">Pizza artesanal</h2>
+        <p class="sheet__description" id="detail-description"></p>
+        <p class="detail__price">Valor sob consulta</p>
+        <div class="field"><label for="detail-flavor">Sabor desejado <span>opcional</span></label><input id="detail-flavor" type="text" maxlength="80" placeholder="Digite um sabor ou deixe em branco"></div>
+        <div class="option-row"><div><strong id="note-label">Adicionar observação</strong><span id="note-description">Inclua uma dúvida ou pedido especial.</span></div><label class="switch"><input id="note-switch" type="checkbox" role="switch" aria-checked="false" aria-labelledby="note-label" aria-describedby="note-description" aria-controls="detail-note-field"><span class="switch__track" aria-hidden="true"></span></label></div>
+        <div class="field" id="detail-note-field" hidden><label for="detail-note">Observação <span>opcional</span></label><textarea id="detail-note" rows="3" maxlength="240" placeholder="Escreva sua observação para a equipe"></textarea></div>
+        <div class="detail__actions">
+          <div class="quantity" aria-label="Quantidade"><button class="quantity__button" id="detail-minus" type="button" aria-label="Diminuir quantidade"><svg class="icon" aria-hidden="true"><use href="#icon-minus"></use></svg></button><span id="detail-quantity" aria-live="polite">1</span><button class="quantity__button" id="detail-plus" type="button" aria-label="Aumentar quantidade"><svg class="icon" aria-hidden="true"><use href="#icon-plus"></use></svg></button></div>
+          <button class="btn btn--primary detail__add" id="add-to-cart" type="button">Adicionar à sacola</button>
+        </div>
+        <p class="fine-print">Sabores, observações e valores estão sujeitos à confirmação por telefone.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="sheet sheet--cart" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="sheet__body">
+      <button class="sheet__close icon-button" type="button" data-close-cart aria-label="Fechar sacola"><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      <p class="eyebrow">SUA LISTA</p><h2 id="cart-title">Minha sacola</h2>
+      <p class="sheet__description" id="cart-storage-note">Sua lista fica neste aparelho e não é enviada automaticamente.</p>
+      <div class="cart-empty" id="cart-empty"><span class="cart-empty__icon"><svg class="icon" aria-hidden="true"><use href="#icon-bag"></use></svg></span><strong>Sua sacola está vazia</strong><p>Escolha uma categoria para montar sua consulta.</p><button class="btn btn--secondary" type="button" data-close-cart>Explorar cardápio</button></div>
+      <div class="cart-items" id="cart-items" hidden></div>
+      <div class="cart-footer" id="cart-footer" hidden><div class="cart-total"><span>Total</span><strong>A confirmar</strong></div><p>Confirme sabores, disponibilidade e preços com a equipe.</p><div class="cart-footer__actions"><button class="btn btn--secondary" id="copy-order" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"></use></svg> Copiar lista</button><a class="btn btn--primary" href="tel:+5571981039452" aria-label="Ligar para consultar o pedido"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg> Ligar agora</a></div></div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+      <div class="field" id="copy-manual-field" hidden><label for="copy-manual">Copie sua lista manualmente</label><textarea id="copy-manual" rows="5" readonly></textarea></div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="noscript">Para montar uma lista, ative o JavaScript. Você também pode ligar para <a href="tel:+5571981039452">(71) 98103-9452</a>.</div></noscript>
 </body>
 </html>
