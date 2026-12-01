@@ -1,12 +1,12 @@
 # Terrazzo Pizza e Burguer
 
-Cardápio virtual estático. Abra `dist/index.html` no navegador para visualizar localmente. O conteúdo e os links estão no próprio HTML; o visual está em `dist/style.css`.
+Cardápio virtual estático. Abra `dist/index.html` no navegador para visualizar localmente. O conteúdo e os links estão no próprio HTML; o visual está em `dist/style.css`, e as cores inspiradas na logo estão em `dist/palette.css`.
 
 As categorias e os dados de contato foram montados com base nas informações fornecidas. O horário exibido é o informado no Instagram; confirme-o antes de divulgar. Como não foi encontrado um cardápio com sabores e preços, eles ficaram para consulta por telefone.
 
 ## Imagens
 
-As imagens `dist/assets/burger.jpg` e `dist/assets/pizza.jpg` são ilustrativas, geradas com a ferramenta integrada de geração de imagens. Elas podem ser substituídas por fotos reais da casa quando estiverem disponíveis.
+A logo em `dist/assets/logo-terrazzo.png` foi fornecida pelo usuário. As imagens `dist/assets/burger.jpg` e `dist/assets/pizza.jpg` são ilustrativas, geradas com a ferramenta integrada de geração de imagens. Elas podem ser substituídas por fotos reais da casa quando estiverem disponíveis.
 
 Prompts utilizados:
 

@@ -4,3 +4,5 @@
 @media(max-width:360px){.hero h1{font-size:52px}.hero-actions{gap:15px}.hero-description{font-size:13px}.mobile-cta>span{font-size:8px}.mobile-cta>a{padding:13px}.card-image{height:230px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 .brand-mark{display:flex;align-items:center;justify-content:center}
+.brand-logo{width:56px;height:56px;object-fit:contain;border-radius:50%;flex:none}.about-logo{width:190px;height:190px;object-fit:contain;border-radius:50%;margin:5px 0}
+@media(max-width:650px){.brand-logo{width:50px;height:50px}.about-logo{width:142px;height:142px;margin:2px 0}}

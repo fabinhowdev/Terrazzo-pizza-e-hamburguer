@@ -1,0 +1,59 @@
+/* Cores inspiradas na logo: preto, branco e o amarelo da chama. */
+:root {
+  --ink: #151515;
+  --deep: #080808;
+  --brown: #292929;
+  --orange: #ffb001;
+  --cream: #f5f5f2;
+  --paper: #fff;
+  --muted: #646464;
+  --line: #d5d5d0;
+}
+
+:focus-visible { outline-color: #ffb001; }
+.desktop-nav a { color: #d0d0d0; }
+.eyebrow.light { color: #ffd47a; }
+.eyebrow.dark { color: #805200; }
+.eyebrow-divider { color: #777; }
+.hero-description { color: #cecece; }
+.hero-bottom { color: #aaa; }
+.hero-photo-caption small { color: #e2e2e2; }
+.image-shade { background: linear-gradient(180deg, #0000000d 40%, #000000cc 100%); }
+.hero-stamp strong { color: #805200; }
+.button-orange { color: #111; }
+.button-orange:hover { background: #ffca51; }
+.light-link { color: #dedede; }
+.section-heading h2 em,
+.card-content h3 em,
+.visit-intro h2 em { color: #8a5700; }
+.section-heading > p,
+.card-content p,
+.visit-intro > p:not(.eyebrow) { color: #626262; }
+.menu-card { border-color: #dfdfda; }
+.card-image { background: #242424; }
+.card-image:after { background: linear-gradient(180deg, #0000005c, transparent 38%, #0000005c); }
+.card-symbol,
+.card-link span,
+.menu-note > a span { color: #8a5700; }
+.card-link:hover,
+.phone-link:hover { color: #6e4600; }
+.menu-note { border-color: #d2d2ca; }
+.note-icon { color: #805200; }
+.menu-note p { color: #626262; }
+.about-section { background: #1a1a1a; }
+.emblem-ring { border-color: #ffb00166; }
+.emblem-ring:before { border-color: #ffb0014d; }
+.about-copy h2 em { color: #ffb001; }
+.about-copy > p:not(.eyebrow) { color: #d5d5d5; }
+.about-tags span { border-color: #ffffff66; }
+.visit-section { background: #eaeae5; }
+.visit-details { border-color: #c9c9c3; }
+.detail-row { border-color: #c9c9c3; }
+.detail-number { color: #737373; }
+.detail-row h3 { color: #805200; }
+.detail-row a:not(.phone-link) { border-color: #805200; }
+.detail-row small { color: #696969; }
+.footer-inner p { color: #aaa; }
+.mobile-menu-link { color: #f1f1f1; }
+.mobile-cta { background: #080808; color: #e8e8e8; }
+.mobile-cta > a { color: #111; }
