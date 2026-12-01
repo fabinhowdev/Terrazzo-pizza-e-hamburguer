@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="palette.css">
+  <link rel="stylesheet" href="menu.css">
 </head>
 <body>
   <a class="skip-link" href="#cardapio">Pular para o cardápio</a>
@@ -35,14 +36,14 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow light"><span class="eyebrow-dot"></span> CAMAÇARI, BAHIA <span class="eyebrow-divider">/</span> SABOR PARA COMPARTILHAR</p>
-          <h1 id="hero-title">Pizza, burger <em>& bons momentos<span>.</span></em></h1>
-          <p class="hero-description">Pizzas artesanais, burgers na parrilha e aquele convite perfeito para reunir quem você gosta.</p>
-          <div class="hero-actions">
-            <a class="button button-orange" href="#cardapio">Explorar cardápio <span aria-hidden="true">↘</span></a>
-            <a class="text-link light-link" href="#contato">Conheça a casa <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-bottom"><span>PARA COMER AQUI OU PEDIR EM CASA</span><span>01 — 02</span></div>
+          <p class="eyebrow light"><span class="eyebrow-dot"></span> TERRAZZO <span class="eyebrow-divider">/</span> CAMAÇARI, BAHIA</p>
+          <h1 id="hero-title">O que você<br><em>vai pedir?</em></h1>
+          <p class="hero-description">Escolha entre pizzas artesanais e burguers na parrilha. Consulte os sabores e preços por telefone.</p>
+          <nav class="hero-actions" aria-label="Ir para uma categoria do cardápio">
+            <a class="button button-orange hero-category" href="#pizzas">Ver pizzas <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline hero-category" href="#burguers">Ver burguers <span aria-hidden="true">↓</span></a>
+          </nav>
+          <div class="hero-bottom"><span>DELIVERY E ATENDIMENTO NO LOCAL</span></div>
         </div>
         <div class="hero-image-wrap">
           <img class="hero-image" src="assets/burger.jpg" alt="Imagem ilustrativa de um hambúrguer artesanal" fetchpriority="high">
@@ -61,20 +62,24 @@
     <section class="menu-section" id="cardapio" aria-labelledby="menu-title">
       <div class="container">
         <div class="section-heading">
-          <div><p class="eyebrow dark"><span class="eyebrow-dot"></span> O MELHOR DOS DOIS MUNDOS</p><h2 id="menu-title">A parte mais<br><em>gostosa do dia.</em></h2></div>
-          <p>Qual vai ser a escolha de hoje? Conheça nossas especialidades e consulte os sabores e valores disponíveis.</p>
+          <div><p class="eyebrow dark"><span class="eyebrow-dot"></span> CARDÁPIO TERRAZZO</p><h2 id="menu-title">Escolha uma<br><em>categoria.</em></h2></div>
+          <p>Selecione uma categoria para conhecer nossas especialidades.</p>
         </div>
+        <nav class="category-nav" aria-label="Categorias do cardápio">
+          <a href="#pizzas"><span>Pizzas</span><span aria-hidden="true">↓</span></a>
+          <a href="#burguers"><span>Burguers</span><span aria-hidden="true">↓</span></a>
+        </nav>
+        <div class="menu-note"><div><span class="note-icon" aria-hidden="true">i</span><p><strong>Sabores e preços por telefone</strong><br>Ligue para conhecer as opções e fazer seu pedido.</p></div><a href="tel:+5571981039452">(71) 98103-9452 <span aria-hidden="true">↗</span></a></div>
         <div class="menu-grid">
-          <article class="menu-card">
-            <div class="card-image"><img src="assets/burger.jpg" alt="Imagem ilustrativa de hambúrguer" loading="lazy"><span class="card-number">01 / NA PARRILHA</span><span class="image-credit">Imagem ilustrativa</span></div>
-            <div class="card-content"><div class="card-title-row"><h3>Burguers<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Hambúrgueres suculentos, preparados na parrilha com paixão.</p><a class="card-link" href="tel:+5571981039452">LIGUE PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
+          <article class="menu-card" id="pizzas" tabindex="-1" aria-labelledby="pizza-title">
+            <div class="card-image"><img src="assets/pizza.jpg" alt="Imagem ilustrativa de pizza artesanal" loading="lazy"><span class="card-number">01 / PIZZAS</span><span class="image-credit">Imagem ilustrativa</span></div>
+            <div class="card-content"><div class="card-title-row"><h3 id="pizza-title">Pizzas<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Consulte os sabores e preços disponíveis para escolher sua pizza.</p><a class="card-link" href="tel:+5571981039452" aria-label="Ligar para consultar sabores e preços de pizzas">LIGAR PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
           </article>
-          <article class="menu-card">
-            <div class="card-image"><img src="assets/pizza.jpg" alt="Imagem ilustrativa de pizza artesanal" loading="lazy"><span class="card-number">02 / PARA COMPARTILHAR</span><span class="image-credit">Imagem ilustrativa</span></div>
-            <div class="card-content"><div class="card-title-row"><h3>Pizzas<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Pizzas premium feitas para deixar qualquer encontro ainda melhor.</p><a class="card-link" href="tel:+5571981039452">LIGUE PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
+          <article class="menu-card" id="burguers" tabindex="-1" aria-labelledby="burger-title">
+            <div class="card-image"><img src="assets/burger.jpg" alt="Imagem ilustrativa de hambúrguer" loading="lazy"><span class="card-number">02 / NA PARRILHA</span><span class="image-credit">Imagem ilustrativa</span></div>
+            <div class="card-content"><div class="card-title-row"><h3 id="burger-title">Burguers<br><em>artesanais</em></h3><span class="card-symbol" aria-hidden="true">✳</span></div><p>Consulte os sabores e preços dos nossos burguers na parrilha.</p><a class="card-link" href="tel:+5571981039452" aria-label="Ligar para consultar sabores e preços de burguers">LIGAR PARA CONSULTAR <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
-        <div class="menu-note"><div><span class="note-icon" aria-hidden="true">i</span><p><strong>Quer saber os sabores e preços?</strong><br>Fale com a gente para conhecer as opções disponíveis.</p></div><a href="tel:+5571981039452">(71) 98103-9452 <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
 
@@ -98,6 +103,6 @@
   </main>
 
   <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio"><img class="brand-logo" src="assets/logo-terrazzo.png" width="150" height="150" alt=""><span class="brand-name">TERRAZZO<small>PIZZA E BURGUER</small></span></a><p>Feito para bons momentos. Camaçari, Bahia.</p><a href="https://www.instagram.com/terrazzocamacari/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a></div></footer>
-  <div class="mobile-cta"><span>FOME DE TERRAZZO?</span><a href="tel:+5571981039452">Ligue para pedir <span aria-hidden="true">↗</span></a></div>
+  <div class="mobile-cta"><span>FAÇA SEU PEDIDO<strong>(71) 98103-9452</strong></span><a href="tel:+5571981039452">Ligar para pedir <span aria-hidden="true">↗</span></a></div>
 </body>
 </html>

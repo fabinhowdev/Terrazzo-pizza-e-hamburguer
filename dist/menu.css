@@ -1,0 +1,76 @@
+/* Navegação direta para as categorias e para o contato. */
+.hero-grid { min-height: 480px; }
+.hero-copy { padding-top: 68px; }
+.hero h1 { font-size: clamp(60px, 6vw, 88px); }
+.hero-description { margin: 22px 0 26px; }
+.hero-actions { gap: 12px; }
+.hero-category { min-width: 165px; gap: 8px; white-space: nowrap; }
+.button-outline { border: 1px solid #a5a5a5; color: #fff; }
+.button-outline:hover { background: #fff; color: #111; }
+.hero-bottom { padding-top: 34px; }
+
+.menu-section { padding-top: 85px; }
+.section-heading { margin-bottom: 30px; }
+.category-nav {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  background: var(--cream);
+  border-block: 1px solid var(--line);
+}
+.category-nav a {
+  min-height: 48px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 18px;
+  border: 1px solid #d5d5d0;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.category-nav a span:last-child { color: #805200; font-size: 18px; }
+.category-nav a:hover { border-color: #805200; }
+.menu-note { margin: 16px 0 24px; }
+.menu-card { scroll-margin-top: 88px; }
+.menu-card:target { outline: 3px solid var(--orange); outline-offset: 3px; }
+.card-link {
+  min-height: 50px;
+  padding: 14px 16px;
+  border: 0;
+  background: var(--ink);
+  color: #fff;
+}
+.card-link span { color: var(--orange); }
+.card-link:hover { background: var(--orange); color: #111; }
+.card-link:hover span { color: #111; }
+.mobile-cta > span strong { display: block; margin-top: 4px; font-size: 13px; letter-spacing: 0; }
+
+@media (max-width: 650px) {
+  .hero-copy { padding: 42px 20px 28px; }
+  .hero h1 { font-size: clamp(48px, 12vw, 68px); }
+  .hero-description { margin: 18px 0 22px; }
+  .hero-actions { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .hero-category { min-width: 0; padding-inline: 14px; }
+  .hero-bottom { padding-top: 24px; }
+  .hero-image-wrap { height: 220px; }
+  .hero-stamp { width: 78px; height: 78px; }
+  .hero-stamp strong { font-size: 16px; }
+  .hero-stamp span { font-size: 6px; }
+  .menu-section { padding-top: 65px; }
+  .section-heading { margin-bottom: 22px; }
+  .category-nav { gap: 8px; }
+  .category-nav a { padding-inline: 14px; }
+  .menu-note { margin: 14px 0 20px; }
+  .mobile-cta > span strong { font-size: 12px; }
+}
+
+@media (max-width: 360px) {
+  .hero h1 { font-size: 46px; }
+  .hero-category { font-size: 11px; }
+}
