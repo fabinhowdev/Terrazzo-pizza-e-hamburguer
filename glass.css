@@ -220,6 +220,10 @@ img { display: block; max-width: 100%; }
 /* Prioriza a leitura das informações essenciais também em telas pequenas. */
 .header__favorite, .header__bag, .sheet__description, .cart-footer__actions .btn { font-size: 14px; }
 @media (max-width: 650px) { .hero__content > p:not(.eyebrow), .product-card__description, .product-card__price, .product-card__action { font-size: 14px; } }
+@media (max-width: 650px) {
+  .header__bag { width: auto; padding: 10px 12px; font-size: 12px; }
+  .product-card__action { text-align: center; white-space: normal; }
+}
 @media (max-width: 360px) { .detail__add { font-size: 14px; } .cart-footer__actions { grid-template-columns: 1fr; } }
 @media (min-width: 1024px) { body { padding-bottom: 0; } .bottom-nav { display: none; } .toast { bottom: 24px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
