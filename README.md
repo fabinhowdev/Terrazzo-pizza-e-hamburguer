@@ -1,12 +1,12 @@
 # Terrazzo Pizza e Burguer
 
-Cardápio virtual estático. Abra `dist/index.html` no navegador para visualizar localmente. O conteúdo e os links estão no HTML; o visual Dark Glass está em `dist/glass.css` e as interações em `dist/app.js`. Os arquivos de estilo anteriores foram preservados, mas não são carregados pela página atual.
+Cardápio virtual estático. Abra `index.html` no navegador para visualizar localmente. O conteúdo e os links estão no HTML; o visual Dark Glass está em `glass.css` e as interações em `app.js`. Os arquivos de estilo anteriores foram preservados, mas não são carregados pela página atual.
 
 As categorias e os dados de contato foram montados com base nas informações fornecidas. O horário exibido é o informado no Instagram; confirme-o antes de divulgar. Como não foi encontrado um cardápio com sabores, adicionais e preços, eles ficaram para confirmação por telefone. A sacola é uma lista de consulta: não envia pedidos nem processa pagamentos. Favoritos e sacola ficam salvos no próprio navegador quando o armazenamento está disponível.
 
 ## Imagens
 
-A logo em `dist/assets/logo-terrazzo.png` foi fornecida pelo usuário. As imagens `dist/assets/burger.webp` e `dist/assets/pizza.webp` são versões otimizadas das imagens ilustrativas geradas com a ferramenta integrada de geração de imagens; os arquivos JPG originais foram preservados. Elas podem ser substituídas por fotos reais da casa quando estiverem disponíveis.
+A logo em `assets/logo-terrazzo.png` foi fornecida pelo usuário. As imagens `assets/burger.webp` e `assets/pizza.webp` são versões otimizadas das imagens ilustrativas geradas com a ferramenta integrada de geração de imagens; os arquivos JPG originais foram preservados. Elas podem ser substituídas por fotos reais da casa quando estiverem disponíveis.
 
 Prompts utilizados:
 
