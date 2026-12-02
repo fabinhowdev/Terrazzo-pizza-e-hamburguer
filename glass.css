@@ -226,4 +226,16 @@ img { display: block; max-width: 100%; }
 }
 @media (max-width: 360px) { .detail__add { font-size: 14px; } .cart-footer__actions { grid-template-columns: 1fr; } }
 @media (min-width: 1024px) { body { padding-bottom: 0; } .bottom-nav { display: none; } .toast { bottom: 24px; } }
+/* Interações suaves para dispositivos com mouse. */
+.product-card, .visit-card, .category-chip, .header__bag, .header__favorite, .icon-button {
+  transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease, background-color 250ms ease;
+}
+.header__nav a, .hero__phone, .visit-card a { transition: color 250ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover, .header__bag:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(255, 140, 0, .2); }
+  .product-card:hover, .visit-card:hover { transform: translateY(-4px); border-color: rgba(255, 174, 85, .45); box-shadow: 0 16px 32px rgba(0, 0, 0, .25); }
+  .category-chip:hover { transform: translateY(-2px); border-color: var(--color-primary-light); background: rgba(166, 93, 32, .32); }
+  .icon-button:hover { transform: scale(1.08); }
+  .hero__phone:hover, .visit-card a:hover { color: var(--color-primary-light); }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
