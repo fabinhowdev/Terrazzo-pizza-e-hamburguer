@@ -2,7 +2,7 @@
 
 Cardápio virtual estático. Abra `index.html` no navegador para visualizar localmente. O conteúdo e os links estão no HTML; o visual Dark Glass está em `glass.css` e as interações em `app.js`. Os arquivos de estilo anteriores foram preservados, mas não são carregados pela página atual.
 
-As categorias e os dados de contato foram montados com base nas informações fornecidas. O horário exibido é o informado no Instagram; confirme-o antes de divulgar. Como não foi encontrado um cardápio com sabores, adicionais e preços, eles ficaram para confirmação por telefone. A sacola é uma lista de consulta: não envia pedidos nem processa pagamentos. Favoritos e sacola ficam salvos no próprio navegador quando o armazenamento está disponível.
+As categorias e os dados de contato foram montados com base nas informações fornecidas. O horário exibido é o informado no Instagram; confirme-o antes de divulgar. Como não foi encontrado um cardápio com sabores, adicionais e preços, eles ficaram para confirmação com a equipe. Os botões de pedido abrem o WhatsApp com uma mensagem pronta. Os favoritos duram enquanto a página estiver aberta.
 
 ## Imagens
 
